@@ -1,0 +1,819 @@
+{
+ "updated": "2026-12-15T03:55:23Z",
+ "videos": [
+  {
+   "nr": "01",
+   "video": "Learjet 60 N722BD (Absturz Florida)",
+   "datum": "2026-11-01",
+   "status": "fertig",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "35,000 ft to the ground in 76 seconds",
+     "url": ""
+    },
+    {
+     "title": "ATC warned them: \"Freeport looks pretty nasty\"",
+     "url": ""
+    },
+    {
+     "title": "Impact. Then ATC keeps calling: \"How do you hear?\"",
+     "url": ""
+    },
+    {
+     "title": "A Southwest jet tries to reach the missing Learjet",
+     "url": ""
+    },
+    {
+     "title": "\"I think an airplane fell\": the first 911 calls",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "02",
+   "video": "Southwest 1380 (Triebwerksexplosion, Notlandung Philadelphia)",
+   "datum": "2018-04-17",
+   "status": "fertig",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "All ATC hears is static. Then: \"engine fire, descending\"",
+     "url": ""
+    },
+    {
+     "title": "\"Declaring an emergency. 149 souls on board\"",
+     "url": ""
+    },
+    {
+     "title": "\"We have part of the aircraft missing\"",
+     "url": ""
+    },
+    {
+     "title": "Landing a 737 on one engine: Southwest 1380",
+     "url": ""
+    },
+    {
+     "title": "The airport fire chief talks to the captain",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "03",
+   "video": "US Airways 1549 (Notwasserung auf dem Hudson)",
+   "datum": "2009-01-15",
+   "status": "im Render",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "\"We're gonna be in the Hudson\"",
+     "url": ""
+    },
+    {
+     "title": "Geese hit both engines at 2,800 ft",
+     "url": ""
+    },
+    {
+     "title": "Helicopter pilots watch an A320 glide into the Hudson",
+     "url": ""
+    },
+    {
+     "title": "\"Got any ideas?\" \"Actually not.\" The last minute",
+     "url": ""
+    },
+    {
+     "title": "\"We got survivors!\" Rescue on the Hudson",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "04",
+   "video": "American Eagle 5342 / PAT25 (Kollision über dem Potomac)",
+   "datum": "2025-01-29",
+   "status": "fertig",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "\"PAT25, pass behind that CRJ\" – the last 40 seconds",
+     "url": ""
+    },
+    {
+     "title": "\"Crash, crash, crash. This is an Alert 3\"",
+     "url": ""
+    },
+    {
+     "title": "Airport ops asks the tower: \"Was that a helo and a CRJ?\"",
+     "url": ""
+    },
+    {
+     "title": "The first boats reach the crash site in the Potomac",
+     "url": ""
+    },
+    {
+     "title": "\"Can you take runway 33?\" – 5 minutes before the collision",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "05",
+   "video": "TWA 800 (Explosion vor Long Island)",
+   "datum": "1996-07-17",
+   "status": "fertig",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "\"We just saw an explosion out here\"",
+     "url": ""
+    },
+    {
+     "title": "TWA 800's last radio call",
+     "url": ""
+    },
+    {
+     "title": "\"TWA 800, Center\" - no answer",
+     "url": ""
+    },
+    {
+     "title": "\"It's still burning down there\"",
+     "url": ""
+    },
+    {
+     "title": "TWA 800 takes off from JFK",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "06",
+   "video": "Swissair 111 (Feuer an Bord, Peggy's Cove)",
+   "datum": "1998-09-02",
+   "status": "im Render",
+   "youtube": "",
+   "shorts": [
+    {
+     "title": "\"Pan Pan Pan\": smoke in the cockpit of Swissair 111",
+     "url": ""
+    },
+    {
+     "title": "Swissair 111's last radio calls: \"We are declaring emergency now\"",
+     "url": ""
+    },
+    {
+     "title": "\"We need more than 30 miles\" | Swissair 111",
+     "url": ""
+    },
+    {
+     "title": "\"We must dump some fuel\": Swissair 111 turns south",
+     "url": ""
+    },
+    {
+     "title": "\"We're not talking to him, and we don't see him\"",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "nr": "07",
+   "video": "Japan Air Lines 123 (Osutaka)",
+   "datum": "1985-08-12",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "08",
+   "video": "Alaska Airlines 261 (Point Mugu)",
+   "datum": "2000-01-31",
+   "status": "Akten da",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "09",
+   "video": "Avianca 52 (Cove Neck)",
+   "datum": "1990-01-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "10",
+   "video": "Asiana 214 (San Francisco)",
+   "datum": "2013-07-06",
+   "status": "Akten da",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "11",
+   "video": "United 232 (Sioux City)",
+   "datum": "1989-07-19",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "12",
+   "video": "Air Canada Express 8646 / Löschfahrzeug (LaGuardia 2026)",
+   "datum": "2026-03-22",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "13",
+   "video": "Delta 191 (Mikroburst DFW)",
+   "datum": "1985-08-02",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "14",
+   "video": "Aloha Airlines 243",
+   "datum": "1988-04-28",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "15",
+   "video": "Gol 1907 / Embraer Legacy N600XL (Brasilien 2006)",
+   "datum": "2006-09-29",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "16",
+   "video": "Colgan Air 3407 (Buffalo)",
+   "datum": "2009-02-12",
+   "status": "Akten da",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "17",
+   "video": "Hudson River 2009 (Piper N71MC / Liberty-Hubschrauber N401LH)",
+   "datum": "2009-08-08",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "18",
+   "video": "Beinahe-Kollision: Air Canada 759 setzt zur Landung auf Taxiway C an (San Francisco)",
+   "datum": "2017-07-07",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "19",
+   "video": "Gestohlene Horizon Air Q400, Seattle",
+   "datum": "2018-08-10",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "20",
+   "video": "Atlas Air 3591 (Trinity Bay)",
+   "datum": "2019-02-23",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "21",
+   "video": "Beinahe-Kollision: American 106 kreuzt die Startbahn vor Delta 1943 (JFK)",
+   "datum": "2023-01-13",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "22",
+   "video": "Beinahe-Kollision: FedEx 1432 setzt im Nebel über Southwest 708 durch (Austin)",
+   "datum": "2023-02-04",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "23",
+   "video": "Alaska Airlines 2059 (Pilot außer Dienst zieht Feuerlöschgriffe)",
+   "datum": "2023-10-22",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "24",
+   "video": "Haneda 2024 (JAL 516 / Küstenwache JA722A)",
+   "datum": "2024-01-02",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "25",
+   "video": "Delta Connection 4819 (Überschlag in Toronto)",
+   "datum": "2025-02-17",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "26",
+   "video": "Beinahe-Kollision: Southwest 2504 startet über Flexjet-Challenger durch (Chicago Midway)",
+   "datum": "2025-02-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "27",
+   "video": "Challenger N10KJ, Bangor (Enteisung abgelaufen)",
+   "datum": "2026-01-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "28",
+   "video": "New York 1960 (United 826 / TWA 266)",
+   "datum": "1960-12-16",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "29",
+   "video": "Zagreb 1976 (British Airways 476 / Inex-Adria 550)",
+   "datum": "1976-09-10",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "30",
+   "video": "PSA 182, San Diego 1978 (mit Cessna 172)",
+   "datum": "1978-09-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "31",
+   "video": "American Airlines 191 (Chicago O'Hare)",
+   "datum": "1979-05-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "32",
+   "video": "Aeroméxico 498, Cerritos 1986 (mit Piper PA-28)",
+   "datum": "1986-08-31",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "33",
+   "video": "Kegworth (British Midland 92)",
+   "datum": "1989-01-08",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "34",
+   "video": "Detroit 1990 (Northwest 1482 / Northwest 299)",
+   "datum": "1990-12-03",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "35",
+   "video": "Los Angeles 1991 (USAir 1493 / SkyWest 5569)",
+   "datum": "1991-02-01",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "36",
+   "video": "Ethiopian 961 (Entführung, Notwasserung)",
+   "datum": "1996-11-23",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "37",
+   "video": "EgyptAir 990",
+   "datum": "1999-10-31",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "38",
+   "video": "Paris-CDG 2000 (Air Liberté 8807 / Streamline Shorts 330)",
+   "datum": "2000-05-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "39",
+   "video": "Linate 2001 (SAS 686 / Cessna Citation D-IEVX)",
+   "datum": "2001-10-08",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "40",
+   "video": "American Airlines 587 (Queens)",
+   "datum": "2001-11-12",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "41",
+   "video": "Überlingen 2002 (Bashkirian 2937 / DHL 611)",
+   "datum": "2002-07-01",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "42",
+   "video": "British Airways 38 (Heathrow)",
+   "datum": "2008-01-17",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "43",
+   "video": "Turkish Airlines 1951 (Schiphol)",
+   "datum": "2009-02-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "44",
+   "video": "Air France 447 (Atlantik)",
+   "datum": "2009-06-01",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "45",
+   "video": "Malaysia Airlines MH370",
+   "datum": "2014-03-08",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "46",
+   "video": "US-Bangla 211 (Kathmandu)",
+   "datum": "2018-03-12",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "47",
+   "video": "Lion Air 610 (Javasee)",
+   "datum": "2018-10-29",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "48",
+   "video": "Azerbaijan Airlines 8243 (Aktau)",
+   "datum": "2024-12-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "49",
+   "video": "Med Jets 056 (Philadelphia)",
+   "datum": "2025-01-31",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "50",
+   "video": "Bering Air 445 (Nome, Alaska)",
+   "datum": "2025-02-06",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "51",
+   "video": "LaGuardia: Zwei Delta-Connection-CRJ-900 kollidieren beim Rollen",
+   "datum": "2025-10-01",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "52",
+   "video": "Beinahe-Kollision: Alaska 294 überfliegt FedEx 777 auf Kreuzungspiste (Newark)",
+   "datum": "2026-03-17",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "53",
+   "video": "Beinahe-Kollision: Marine One und Envoy 3742 bei Washington National",
+   "datum": "2026-08-04",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "54",
+   "video": "21 Air 7598 (Pistenüberrollung Miami)",
+   "datum": "2026-09-06",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "55",
+   "video": "Miami: UPS 767 und Copa 737 kollidieren an Rollwegkreuzung",
+   "datum": "2026-11-14",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "56",
+   "video": "Grand Canyon 1956 (TWA 2 / United 718)",
+   "datum": "1956-06-30",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "57",
+   "video": "Teneriffa (KLM 4805 / Pan Am 1736)",
+   "datum": "1977-03-27",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "58",
+   "video": "British Airways 9 (Vulkanasche, Jakarta)",
+   "datum": "1982-06-24",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "59",
+   "video": "Air Canada 143 ('Gimli Glider')",
+   "datum": "1983-07-23",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "60",
+   "video": "Madrid-Barajas 1983 (Iberia 350 / Aviaco 134)",
+   "datum": "1983-12-07",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "61",
+   "video": "Charkhi Dadri 1996 (Saudia 763 / Kazakhstan Airlines 1907)",
+   "datum": "1996-11-12",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "62",
+   "video": "SilkAir 185",
+   "datum": "1997-12-19",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "63",
+   "video": "Air France 4590 (Concorde, Gonesse)",
+   "datum": "2000-07-25",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "64",
+   "video": "Air Transat 236 (Gleitflug zu den Azoren)",
+   "datum": "2001-08-24",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "65",
+   "video": "Air France 358 (Toronto)",
+   "datum": "2005-08-02",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "66",
+   "video": "Helios Airways 522 (Geisterflug)",
+   "datum": "2005-08-14",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "67",
+   "video": "Qantas 32 (A380-Triebwerksexplosion)",
+   "datum": "2010-11-04",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "68",
+   "video": "LAM Mozambique 470",
+   "datum": "2013-11-29",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "69",
+   "video": "Malaysia Airlines MH17 (Ostukraine)",
+   "datum": "2014-07-17",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "70",
+   "video": "Germanwings 9525 (Französische Alpen)",
+   "datum": "2015-03-24",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "71",
+   "video": "Ethiopian Airlines 302 (Bishoftu)",
+   "datum": "2019-03-10",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "72",
+   "video": "China Eastern 5735",
+   "datum": "2022-03-21",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "73",
+   "video": "Jeju Air 2216 (Muan)",
+   "datum": "2024-12-29",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "74",
+   "video": "Scottsdale: Learjet 35 von Vince Neil schert aus und rammt geparkten Gulfstream",
+   "datum": "2025-02-10",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "75",
+   "video": "Marana (Arizona): Lancair kollidiert im Platzrundenverkehr mit Cessna 172",
+   "datum": "2025-02-19",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "76",
+   "video": "Hubschrauberabsturz Hudson River 2025 (N216MH)",
+   "datum": "2025-04-10",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "77",
+   "video": "Air India 171 (Ahmedabad)",
+   "datum": "2025-06-12",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "78",
+   "video": "Angara Airlines 2311 (Tynda)",
+   "datum": "2025-07-24",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "79",
+   "video": "UPS 2976 (Louisville)",
+   "datum": "2025-11-04",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "80",
+   "video": "SATENA 8849 (Kolumbien)",
+   "datum": "2026-01-28",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "81",
+   "video": "K2 Airways 1732 (Arabisches Meer)",
+   "datum": "2026-07-07",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "82",
+   "video": "flydubai 1073 (Angriff im Cockpit, Umleitung Tabuk)",
+   "datum": "2026-09-30",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "83",
+   "video": "Hughes Airwest 706 (mit Marine-F-4B)",
+   "datum": "1971-06-06",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "84",
+   "video": "Shizukuishi 1971 (All Nippon 58 / JASDF F-86)",
+   "datum": "1971-07-30",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "85",
+   "video": "PSA 1771",
+   "datum": "1987-12-07",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  },
+  {
+   "nr": "86",
+   "video": "Pan Am 103 (Lockerbie, Bombenanschlag)",
+   "datum": "1988-12-21",
+   "status": "geplant",
+   "youtube": "",
+   "shorts": []
+  }
+ ]
+}

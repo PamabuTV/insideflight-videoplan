@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside Flight – Videoplan</title>
+<style>
+  :root {
+    --bg: #0b0d10; --panel: #12161b; --line: #232a32; --fg: #e8eaed; --muted: #8b949e;
+    --orange: #f0b45c; --ok: #5fd68a; --warn: #f0b45c; --info: #8fb4ff;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { padding: 16px; max-width: 1100px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 20px; font-weight: 700; letter-spacing: .02em; }
+  h1 span { color: var(--orange); }
+  .lead { margin: 0 0 12px; color: var(--muted); }
+  .lead b { color: var(--fg); font-variant-numeric: tabular-nums; }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .bar button { background: var(--panel); color: var(--muted); border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 12px; font: inherit; font-size: 12px; cursor: pointer; }
+  .bar button.on { color: var(--fg); border-color: var(--orange); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
+    font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td.nr, td.date { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .badge { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12px; white-space: nowrap;
+    border: 1px solid var(--line); color: var(--muted); }
+  .badge.fertig { color: var(--ok); border-color: var(--ok); }
+  .badge.render { color: var(--warn); border-color: var(--warn); }
+  .badge.akten { color: var(--info); border-color: var(--info); }
+  .badge.online { color: #0b0d10; background: var(--ok); border-color: var(--ok); }
+  .links { margin-top: 4px; display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: 12px; }
+  .links a, .links span { padding: 1px 8px; border-radius: 6px; border: 1px solid var(--line); white-space: nowrap; text-decoration: none; }
+  .links a { color: var(--orange); border-color: #5a4320; }
+  .links a:hover { background: #2a2113; }
+  .links a.main { color: #0b0d10; background: var(--orange); border-color: var(--orange); font-weight: 600; }
+  .links span { color: #59616b; }
+  .muted { color: var(--muted); }
+  .foot { margin-top: 8px; font-size: 12px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>INSIDE <span>FLIGHT</span> – Videoplan</h1>
+  <p class="lead" id="lead">Lade Videoliste …</p>
+  <div class="bar" id="bar">
+    <button data-f="" class="on">Alle</button>
+    <button data-f="fertig">Fertig</button>
+    <button data-f="im Render">Im Render</button>
+    <button data-f="Akten da">NTSB-Akten bereit</button>
+    <button data-f="geplant">Geplant</button>
+    <button data-f="online">Auf YouTube</button>
+  </div>
+  <div class="card"><div class="scroll">
+    <table>
+      <thead><tr><th>Nr.</th><th>Video</th><th>Datum</th><th>Stand</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div></div>
+  <p class="foot" id="foot"></p>
+</div>
+<script>
+(() => {
+  const DATA_URL = 'videoplan.json';
+  const REFRESH_MS = 5 * 60 * 1000;
+  let videos = [], filter = '';
+  const isUrl = (s) => /^https?:\/\//.test((s || '').trim());
+  const fmtDate = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? `${m[3]}.${m[2]}.${m[1]}` : (s || ''); };
+  const badge = {
+    'fertig': ['fertig', 'Fertig'], 'im Render': ['render', 'Im Render'],
+    'Akten da': ['akten', 'NTSB-Akten bereit'], 'geplant': ['', 'Geplant'],
+  };
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+  function render() {
+    const tb = document.getElementById('rows');
+    tb.replaceChildren();
+    for (const v of videos) {
+      const online = isUrl(v.youtube);
+      if (filter === 'online' ? !online : (filter && v.status !== filter)) continue;
+      const tr = el('tr');
+      const title = el('td');
+      title.append(el('div', '', v.video));
+      const shorts = Array.isArray(v.shorts) ? v.shorts : [];
+      if (online || shorts.length) {
+        const links = el('div', 'links');
+        const link = (url, text, cls, tip) => {
+          if (isUrl(url)) {
+            const a = el('a', cls || '', text + ' ↗');
+            a.href = url.trim(); a.target = '_blank'; a.rel = 'noopener noreferrer';
+            if (tip) a.title = tip;
+            links.append(a);
+          } else {
+            const s = el('span', '', text);
+            s.title = (tip ? tip + ' – ' : '') + 'noch nicht hochgeladen';
+            links.append(s);
+          }
+        };
+        link(v.youtube, 'Hauptvideo', 'main', v.video);
+        shorts.forEach((sh, i) => link(sh.url, 'Short ' + (i + 1), '', sh.title));
+        title.append(links);
+      }
+      tr.append(el('td', 'nr', v.nr), title, el('td', 'date', fmtDate(v.datum)));
+      const st = el('td');
+      const [cls, txt] = online ? ['online', 'Online'] : (badge[v.status] || ['', v.status || '']);
+      st.append(el('span', 'badge ' + cls, txt));
+      tr.append(st);
+      tb.append(tr);
+    }
+    const n = (t) => videos.filter(t).length;
+    const lead = document.getElementById('lead');
+    lead.replaceChildren();
+    const parts = [
+      [n((v) => v.status === 'fertig' || isUrl(v.youtube)), ' von '], [videos.length, ' Videos fertig, '],
+      [n((v) => v.status === 'im Render'), ' im Render, '], [n((v) => isUrl(v.youtube)), ' auf YouTube.'],
+    ];
+    for (const [num, txt] of parts) { lead.append(el('b', '', String(num)), document.createTextNode(txt)); }
+  }
+
+  async function load() {
+    try {
+      const r = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) throw new Error(r.status);
+      const d = await r.json();
+      videos = Array.isArray(d.videos) ? d.videos : [];
+      const when = d.updated ? new Date(d.updated) : null;
+      document.getElementById('foot').textContent = when && !isNaN(when)
+        ? 'Stand: ' + when.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })
+        : '';
+      render();
+    } catch (e) {
+      if (!videos.length) document.getElementById('lead').textContent = 'Die Videoliste konnte nicht geladen werden.';
+    }
+  }
+
+  for (const b of document.querySelectorAll('#bar button')) {
+    b.addEventListener('click', () => {
+      filter = b.dataset.f;
+      for (const o of document.querySelectorAll('#bar button')) o.classList.toggle('on', o === b);
+      render();
+    });
+  }
+  load();
+  setInterval(load, REFRESH_MS);
+})();
+</script>
+</body>
+</html>
