@@ -67,7 +67,7 @@
 </div>
 <script>
 (() => {
-  const DATA_URL = 'videoplan.json';
+  const DATA_URL = 'https://pamabutv.github.io/insideflight-videoplan/videoplan.json';   // absolute, so embeds elsewhere (StackBlitz) always load the live list
   const REFRESH_MS = 5 * 60 * 1000;
   let videos = [], filter = '';
   const isUrl = (s) => /^https?:\/\//.test((s || '').trim());
